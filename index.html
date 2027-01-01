@@ -5,287 +5,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>About Me – Zipeng Wu | 吴子鹏</title>
+<title>Zipeng Wu | 吴子鹏 · USTC</title>
 
 <meta name="description" content="Zipeng Wu, PhD student at USTC. Research in agentic reinforcement learning, multi-agent decision-making and human–AI collaboration.">
 
-<style>
-
-/* =========================
-   Global Settings
-   ========================= */
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    color: #333332;
-    background: white;
-    font: 15px/1.5 Georgia, "Times New Roman", serif;
-}
-
-/* =========================
-   Page Layout
-   ========================= */
-
-.page {
-    width: min(1040px, 92%);
-    margin: 48px auto;
-    display: grid;
-    grid-template-columns: 216px minmax(0, 1fr);
-    gap: 58px;
-}
-
-/* =========================
-   Sidebar
-   ========================= */
-
-aside {
-    align-self: start;
-    position: sticky;
-    top: 38px;
-    font: 14px/1.5 Arial, sans-serif;
-}
-
-img {
-    display: block;
-    width: 152px;
-    height: 152px;
-    object-fit: cover;
-    object-position: center 29%;
-    border-radius: 50%;
-    background: #e8eef1;
-    margin: 24px 0 16px;
-}
-
-.name, h1, h2 {
-    font-family: "Arial Narrow", Arial, sans-serif;
-    line-height: 1.16;
-    letter-spacing: -0.6px;
-    color: #292d31;
-}
-
-.name {
-    font-size: 23px;
-    font-weight: bold;
-}
-
-.name span {
-    font: 16px serif;
-    margin-left: 5px;
-}
-
-aside a {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    color: #333;
-    margin: 8px 0;
-}
-
-svg {
-    width: 16px;
-    height: 16px;
-    flex: none;
-}
-
-/* =========================
-   Headings
-   ========================= */
-
-h1 {
-    font-size: 36px;
-    margin: 0 0 14px;
-}
-
-h2 {
-    font-size: 24px;
-    margin: 0 0 12px;
-}
-
-/* =========================
-   Paragraphs and Lists
-   ========================= */
-
-p, ul {
-    margin: 0 0 10px;
-}
-
-ul {
-    padding-left: 23px;
-}
-
-li {
-    margin: 4px 0;
-}
-
-li::marker {
-    color: #626c75;
-}
-
-/* =========================
-   Sections
-   ========================= */
-
-section {
-    border-top: 1px solid #dadcde;
-    padding: 18px 0 8px;
-    margin-top: 10px;
-}
-
-main > p:last-of-type {
-    margin-bottom: 18px;
-}
-
-/* =========================
-   Hyperlinks
-   ========================= */
-
-a {
-    color: #176299;
-    text-decoration: none;
-}
-
-a:hover, a:focus {
-    text-decoration: underline;
-}
-
-/* =========================
-   Publications
-   ========================= */
-
-.paper {
-    margin: 0 0 14px;
-}
-
-.paper b {
-    display: block;
-    line-height: 1.35;
-    margin-bottom: 3px;
-}
-
-.paper em {
-    color: #565c60;
-    font-size: 14px;
-}
-
-/* =========================
-   News
-   ========================= */
-
-time {
-    font-weight: bold;
-}
-
-/* =========================
-   Footer
-   ========================= */
-
-footer {
-    border-top: 1px solid #ddd;
-    padding: 16px 0;
-    font: 12px Arial, sans-serif;
-    color: #646b72;
-}
-
-/* =========================
-   Mobile Devices
-   ========================= */
-
-@media (max-width: 800px) {
-
-    .page {
-        display: block;
-        margin: 25px auto;
-        width: 90%;
-    }
-
-    aside {
-        position: static;
-        display: flow-root;
-        margin-bottom: 24px;
-    }
-
-    img {
-        float: left;
-        width: 100px;
-        height: 100px;
-        margin: 0 17px 0 0;
-    }
-
-    .name {
-        font-size: 20px;
-    }
-
-    .name span {
-        font-size: 14px;
-    }
-
-    aside a {
-        font-size: 13px;
-        gap: 5px;
-    }
-
-    h1 {
-        font-size: 30px;
-    }
-
-    h2 {
-        font-size: 22px;
-    }
-
-    body {
-        font-size: 14px;
-    }
-
-    .paper em {
-        font-size: 13px;
-    }
-}
-
-@media (max-width: 365px) {
-
-    img {
-        width: 78px;
-        height: 78px;
-        margin-right: 10px;
-    }
-
-    aside a {
-        font-size: 12px;
-    }
-
-    .name {
-        font-size: 18px;
-    }
-
-    .name span {
-        font-size: 13px;
-    }
-}
-
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-
-
-<body>
-
-<div class="page">
-
-<!-- =========================
-     Personal Information
-     ========================= -->
-
+<body id="top">
+<header>
+<nav aria-label="Main">
+    <a href="#top">Homepage</a>
+    <a href="#about">About Me</a>
+    <a href="#news">News</a>
+    <a href="#education">Education</a>
+    <a href="#publications">Publications</a>
+    <a href="#awards">Awards</a>
+</nav>
+</header>
+<div class="layout">
 <aside>
-
-    <img src="portrait.png" alt="Zipeng Wu">
-
-    <div class="name">
-        Zipeng Wu <span lang="zh">吴子鹏</span>
-    </div>
-
+<picture>
+        <source srcset="portrait.webp" type="image/webp">
+        <img src="portrait.png" width="1607" height="1980" alt="Zipeng Wu">
+    </picture>
+<div>
+    <h1>Zipeng Wu <span lang="zh">(吴子鹏)</span></h1>
+    <p>Ph.D. Student @ USTC</p>
+</div>
+<div class="contacts">
     <a href="mailto:ustc_zpwu@163.com">
         <svg viewBox="0 0 24 24"
              fill="none"
@@ -309,48 +56,27 @@ footer {
         GitHub
     </a>
 
+</div>
 </aside>
-
-
 <main>
+<section id="about">
+    <h2>About Me</h2>
+<p>I’m a PhD student in Control Science and Engineering at the
+        <a href="https://www.ustc.edu.cn/">University of Science and Technology of China (USTC)</a>.
+        I expect to graduate in 2029.</p>
+        <p>I study how language agents learn from delayed rewards and how teams of agents adapt to human decisions.
+        My current work focuses on reinforcement learning for long-horizon tasks.</p>
 
-<!-- =========================
-     About Me
-     ========================= -->
-
-<h1>About Me</h1>
-
-<p>
-    I’m a PhD student in Control Science and Engineering at the
-    <a href="https://www.ustc.edu.cn/">
-        University of Science and Technology of China (USTC)</a>.
-    I expect to graduate in 2029.
-</p>
-
-<p>
-    I study how language agents learn from delayed rewards and how
-    teams of agents adapt to human decisions. My current work focuses
-    on reinforcement learning for long-horizon tasks.
-</p>
-
-
-<!-- =========================
-     Research Interests
-     ========================= -->
-
-<section>
-
-    <h2>Research Interests</h2>
-
+    <h3>Research Interests</h3>
     <ul>
-        <li>Agentic reinforcement learning and LLM post-training</li>
-        <li>Human–AI collaboration and adaptive language agents</li>
-        <li>Multi-agent reinforcement learning and robot coordination</li>
+        <li><b>Agentic reinforcement learning</b> – LLM post-training and long-horizon decision-making
+        </li>
+        <li><b>Human–AI collaboration</b> – Language agents that adapt to human decisions
+        </li>
+        <li><b>Multi-agent systems</b> – Multi-agent reinforcement learning and robot coordination
+        </li>
     </ul>
-
 </section>
-
-
 <!-- =========================
      Ongoing Research
      ========================= -->
@@ -379,9 +105,8 @@ footer {
      News
      ========================= -->
 
-<section>
-
-    <h2>News</h2>
+<section id="news">
+    <h2>🔥 News</h2>
 
     <ul>
 
@@ -396,22 +121,19 @@ footer {
         -->
 
         <li>
-            <time>November 2026</time> ·
-            Our work on human supervision in multi-agent
+            <time>2026.11</time> · Our work on human supervision in multi-agent
             reinforcement learning was accepted by
             <b>IEEE TAES</b>.
         </li>
 
         <li>
-            <time>November 2025</time> ·
-            Our work on graph attention-driven reinforcement
+            <time>2025.11</time> · Our work on graph attention-driven reinforcement
             learning for cross-scenario cooperative interception
             was accepted by <b>Acta Automatica Sinica</b>.
         </li>
 
         <li>
-            <time>May 2025</time> ·
-            I joined the Technical University of Munich as an
+            <time>2025.05</time> · I joined the Technical University of Munich as an
             exchange student in Information Engineering.
         </li>
 
@@ -420,83 +142,8 @@ footer {
 </section>
 
 
-<!-- =========================
-     Selected Publications
-     ========================= -->
-
-<section>
-
-    <h2>Selected Publications</h2>
-
-    <!-- Paper 1 -->
-
-    <div class="paper">
-
-        <b>
-            TopoHRI-VLM: Topology-Aware Human-AI Collaboration
-            for Multi-Robot Adaptive Semantic Search
-        </b>
-
-        <em>First author</em> ·
-        <em>IEEE Transactions on Industrial Electronics, 2027</em>
-        <!-- <a href="https://github.com/USTC-AIR-Lab/TopoHRI-VLM">Code</a> -->
-
-    </div>
-
-    <!-- Paper 2 -->
-
-    <div class="paper">
-
-        <b>
-            A Generalizable Human-on-the-Loop Threat-Aware MARL
-            Framework for Multi-agent Confrontation
-        </b>
-
-        <em>First author</em> ·
-        <em>IEEE Transactions on Aerospace and Electronic Systems, 2026</em>
-        <!-- <a href="https://github.com/wuzpeng/MARL_TTA_HSI">Code</a> -->
-
-    </div>
-
-    <!-- Paper 3 -->
-
-    <div class="paper">
-
-        <b>
-            Graph Attention-Driven Reinforcement Learning for
-            Cross-Scenario Cooperative Interception
-        </b>
-
-        <em>First author</em> ·
-        <em>Acta Automatica Sinica, 2025</em>
-
-    </div>
-
-    <!-- Paper 4 -->
-
-    <div class="paper">
-
-        <b>
-            A Non-Homogeneity Mapless Navigation Based on Hierarchical Safe Reinforcement Learning in Dynamic Complex Environments
-        </b>
-
-        <em>Co-author</em> ·
-        <em>
-            IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024
-        </em>
-
-    </div>
-
-</section>
-
-
-<!-- =========================
-     Education & Experience
-     ========================= -->
-
-<section>
-
-    <h2>Education &amp; Experience</h2>
+<section id="education">
+    <h2>📖 Education &amp; Experience</h2>
 
     <ul>
 
@@ -518,15 +165,72 @@ footer {
     </ul>
 
 </section>
+<section id="publications">
+    <h2>📝 Selected Publications</h2>
 
+    <div class="paper">
+        <a class="figure" href="figures/tie-fig9.jpg"><img loading="lazy" src="figures/tie-fig9.webp" alt="Fig. 9. Corridor search with query switching and campus courtyard search with human ROI guidance"></a>
+        <div>
 
-<!-- =========================
-     Honors & Awards
-     ========================= -->
+        <b>
+            TopoHRI-VLM: Topology-Aware Human-AI Collaboration
+            for Multi-Robot Adaptive Semantic Search
+        </b>
 
-<section>
+        <em>First author</em> ·
+        <em>IEEE Transactions on Industrial Electronics, 2027</em> · <a href="https://github.com/USTC-AIR-Lab/TopoHRI-VLM">Code</a>
 
-    <h2>Honors &amp; Awards</h2>
+        </div>
+    </div>
+
+    <div class="paper">
+        <a class="figure" href="figures/marl.png"><img loading="lazy" src="figures/marl.webp" alt="Threat-aware MARL framework with TTA and HSI modules"></a>
+        <div>
+
+        <b>
+            A Generalizable Human-on-the-Loop Threat-Aware MARL
+            Framework for Multi-agent Confrontation
+        </b>
+
+        <em>First author</em> ·
+        <em>IEEE Transactions on Aerospace and Electronic Systems, 2026</em> · <a href="https://github.com/wuzpeng/MARL_TTA_HSI">Code</a>
+
+        </div>
+    </div>
+
+    <div class="paper">
+        <a class="figure" href="figures/aas.jpg"><img loading="lazy" src="figures/aas.webp" alt="Fig. 2. Dynamic grouping graph attention swarm interception framework"></a>
+        <div>
+
+        <b>
+            Graph Attention-Driven Reinforcement Learning for
+            Cross-Scenario Cooperative Interception
+        </b>
+
+        <em>First author</em> ·
+        <em>Acta Automatica Sinica, 2026</em> · <a href="https://www.aas.net.cn/cn/article/doi/10.16383/j.aas.c250382">Paper</a>
+
+        </div>
+    </div>
+
+    <div class="paper">
+        <a class="figure" href="figures/iros.png"><img loading="lazy" src="figures/iros.webp" width="1050" height="256" alt="Fig. 2. Three training stages of the HSRLN navigation algorithm"></a>
+        <div>
+
+        <b>
+            A Non-Homogeneity Mapless Navigation Based on Hierarchical Safe Reinforcement Learning in Dynamic Complex Environments
+        </b>
+
+        <em>Co-author</em> ·
+        <em>
+            IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024
+        </em> · <a href="https://doi.org/10.1109/IROS58592.2024.10802193">Paper</a>
+
+        </div>
+    </div>
+</section>
+<section id="awards">
+    <h2>🏆 Honors &amp; Awards</h2>
 
     <ul>
 
@@ -554,11 +258,10 @@ footer {
 <footer>
     © Zipeng Wu · Hosted on GitHub Pages ·
     Layout inspired by
-    <a href="https://yyvhang.github.io/">Yuhang Yang</a>
+    <a href="https://yyvhang.github.io/">Yuhang Yang</a> and <a href="https://xuyongchao-bot.github.io/">Yongchao Xu</a>
 </footer>
 
 </main>
-
 </div>
 
 </body>
